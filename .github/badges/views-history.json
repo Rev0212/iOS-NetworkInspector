@@ -287,8 +287,18 @@
       "timestamp": "2026-12-02T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-03T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-04T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
-  "total": 83,
-  "total_uniques": 43
+  "total": 84,
+  "total_uniques": 44
 }
